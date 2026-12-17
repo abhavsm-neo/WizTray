@@ -2,6 +2,8 @@
 
 Control a WiZ smart bulb (Philips Smart Wi-Fi, WiZ platform) from the Windows system tray, global hotkeys and a desktop widget. It talks to the bulb directly over your local network, so there's no cloud account and no lag.
 
+![The WizTray desktop widget: warm white, a color, and collapsed to an orb](docs/widget.png)
+
 ## Features
 
 - **Tray icon** tinted with the bulb's current color (grey when off, a red ✕ when it can't reach the bulb). Right-click for on/off, brightness presets, warm to cool whites, colors, all 32 WiZ scenes and a color picker.
