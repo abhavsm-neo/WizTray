@@ -32,7 +32,13 @@ Control a WiZ smart bulb (Philips Smart Wi-Fi, WiZ platform) from the Windows sy
 
 ## Install
 
-There's no prebuilt download yet. Build it yourself with Python 3.10 or newer:
+Download `WizTray.exe` from the [latest release](https://github.com/abhavsm-neo/WizTray/releases/latest) and run it. It's a single file with nothing to install, so put it wherever you like. To start it with Windows, right-click the tray icon and tick **Launch at startup**.
+
+The exe isn't code-signed, so Windows SmartScreen may say "Windows protected your PC" the first time. Click **More info → Run anyway**.
+
+### Build from source
+
+With Python 3.10 or newer:
 
 ```
 git clone https://github.com/abhavsm-neo/WizTray.git
@@ -42,7 +48,7 @@ py -m venv .venv
 .venv\Scripts\python build.py
 ```
 
-This produces `dist\WizTray.exe`, a single file you can put anywhere. Run it, then right-click the tray icon and tick **Launch at startup** if you want it to start with Windows.
+This produces `dist\WizTray.exe`.
 
 To run from source without building: `.venv\Scripts\python run.py`.
 
